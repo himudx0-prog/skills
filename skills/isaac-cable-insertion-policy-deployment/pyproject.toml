@@ -15,7 +15,7 @@ PyYAML = "6.0.3"
 numpy = "2.5.4"
 scipy = "1.18.1"
 usd-core = "26.8"
-torch = "2.12.0"
+torch = "2.13.0"
 
 # Inventory only: use product-managed versions in IsaacLab, Isaac Sim and ROS.
 # ROS packages are distributed through apt; see package.xml and references/dependencies.md.
